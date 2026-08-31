@@ -1,0 +1,17 @@
+{
+  "name": "Dairy Farm Management System",
+  "short_name": "Dairy Farm",
+  "description": "Comprehensive dairy farm management system for monitoring herd health, milk production, breeding records, feeds, rations, and finances.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#178a55",
+  "icons": [
+    {
+      "src": "/bella-cow.jpg",
+      "sizes": "192x192 512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
